@@ -1,5 +1,5 @@
 <p align="center">
-<header><b>DENIM project</b></header>
+<b>DENIM project</b>
 </p>
 <p align="center">
 DENIM is designed to be the universal solution to package managing and installing
