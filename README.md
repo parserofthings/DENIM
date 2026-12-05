@@ -8,7 +8,7 @@ DENIM is designed to be the universal solution to package managing and installin
 Licence
 -------------------
 
-DENIM will be licensed under the GNU General Public Licence 3.0, or at your determination, any later version.
+DENIM will (SOMEDAY, not now) be licensed under the GNU General Public Licence 3.0.
 
 Name
 -------------------
