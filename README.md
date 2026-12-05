@@ -14,3 +14,8 @@ Name
 -------------------
 
 DENIM stands for "DEnim is Not an Install Manager", or if you're particularly exited, "Denim is Excellently Not an Install Manager" 
+
+Who?
+-------------------
+My internet handle is "parserofthings" which has surprisingly not been taken pretty much anywhere.
+My name is my business, for now.
